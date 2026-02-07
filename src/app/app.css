@@ -1,0 +1,8 @@
+@import "@fontsource/tajawal";
+
+
+* {
+    font-family: tajawal;
+    background-color: black;
+    color: white;
+}

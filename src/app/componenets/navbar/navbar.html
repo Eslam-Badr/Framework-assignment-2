@@ -1,0 +1,46 @@
+<nav class="navbar bg-dark navbar-expand-lg bg-body-tertiary" data-bs-theme="dark">
+  <div class="container-fluid">
+
+
+    <div>
+
+    </div>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+      aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse " id="navbarSupportedContent">
+
+      <div class="d-flex gap-3">
+        <button class="btn btn-orange rounded-pill border-0">ابدأ القراءة</button>
+        <button class="btn btn-dark border-0"><i class="fa-solid fa-magnifying-glass"></i></button>
+      </div>
+
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0 d-flex justify-content-center align-items-center">
+        <li
+          class="nav-item rounded-pill border border-1 border-black d-flex justify-content-center align-items-center p-2 gap-3">
+          <a class="nav-link rounded-pill py-2 px-3" routerLink="/about" routerLinkActive="bg-orange">من نحن</a>
+          <a class="nav-link rounded-pill py-2 px-3" routerLink="/blog" routerLinkActive="bg-orange">المدونة</a>
+          <a class="nav-link rounded-pill py-2 px-3" routerLink="/home" routerLinkActive="bg-orange">الرئيسية</a>
+        </li>
+      </ul>
+
+    </div>
+
+
+    <div class="nav-item d-flex justify-content-center align-items-center">
+
+      <div class="me-2">
+        <h1 class="fs-4 fw-bolder text-end m-0">{{siteInfo.name}}</h1>
+        <span class="p-0"> {{siteInfo.tagline}} </span>
+      </div>
+
+      <div>
+        <img src="https://adasa-psi.vercel.app/assets/logo-GdqARQRt.png" class="w-100" alt="logo"
+          style="width: 50px; height: 50px;">
+      </div>
+
+    </div>
+  </div>
+</nav>
